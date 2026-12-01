@@ -1,0 +1,11 @@
+{
+  "name": "sc-log",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline strength & conditioning log (PWA). No build step: serve the folder over HTTPS.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8080"
+  }
+}
